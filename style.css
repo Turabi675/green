@@ -206,6 +206,10 @@ header.scrolled .nav-links a {
     margin-bottom: 15px;
 }
 
+#projects .section-header h2 {
+    color: var(--primary-color);
+}
+
 .section-header p {
     color: var(--text-light);
     max-width: 600px;
